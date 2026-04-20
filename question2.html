@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+  </head>
+  <body>
+    <script>
+      let input = prompt("Enter a number:");
+      let converted = Number(input);
+
+      let values = [0, "", "hello", null, undefined, NaN];
+
+      for (let i = 0; i < values.length; i++) {
+        if (values[i]) {
+          alert(String(values[i]) + " ➡️ TRUTHY");
+        } else {
+          alert(String(values[i]) + " ➡️ FALSY");
+        }
+      }
+    </script>
+  </body>
+</html>
